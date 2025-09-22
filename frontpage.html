@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DermaMind-AI - Professional Dermatological Analysis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-background text-foreground transition-colors duration-300">
+    <header class="bg-secondary/80 backdrop-blur-lg sticky top-0 z-40 border-b">
+      <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+        <a href="#" class="flex items-center space-x-2">
+          <svg class="h-8 w-8 text-primary" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75l3 3m0 0l3-3m-3 3v-7.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+          <span class="text-xl font-bold">DermaMind-AI</span>
+        </a>
+        <div class="flex items-center space-x-4">
+          <a href="#features" class="text-sm font-medium hover:text-primary transition-colors">Features</a>
+          <a href="#faq" class="text-sm font-medium hover:text-primary transition-colors">FAQ</a>
+          <a href="login.html" class="bg-primary text-primary-foreground font-semibold px-4 py-2 rounded-md hover:opacity-90 transition-opacity">Login</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="bg-secondary py-20 text-center overflow-hidden">
+        <div class="container">
+          <h1 data-animate data-delay="100" class="text-4xl md:text-6xl font-bold text-primary">AI-Powered Dermatological Analysis</h1>
+          <p data-animate data-delay="200" class="mt-4 text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
+            Get professional-grade skin health insights with our clinically-validated, AI-powered platform.
+          </p>
+          <a href="login.html" data-animate data-delay="300" class="inline-block mt-8 bg-primary text-primary-foreground font-semibold px-8 py-3 rounded-md hover:opacity-90 transition-transform hover:scale-105">
+            Get Started
+          </a>
+        </div>
+      </section>
+
+      <section id="features" class="py-20">
+        <div class="container grid gap-8 md:grid-cols-3">
+            <div data-animate data-delay="100" class="card-hover bg-card p-6 rounded-lg border">
+                <i data-lucide="microscope" class="w-10 h-10 text-primary mb-4"></i>
+                <h3 class="text-xl font-bold text-card-foreground">Precision Analysis</h3>
+                <p class="mt-2 text-muted-foreground">Our AI analyzes images with incredible accuracy, detecting patterns invisible to the human eye.</p>
+            </div>
+            <div data-animate data-delay="200" class="card-hover bg-card p-6 rounded-lg border">
+                <i data-lucide="stethoscope" class="w-10 h-10 text-primary mb-4"></i>
+                <h3 class="text-xl font-bold text-card-foreground">Clinical Grade</h3>
+                <p class="mt-2 text-muted-foreground">Developed with leading dermatologists and validated in clinical studies for reliable results.</p>
+            </div>
+            <div data-animate data-delay="300" class="card-hover bg-card p-6 rounded-lg border">
+                <i data-lucide="shield-check" class="w-10 h-10 text-primary mb-4"></i>
+                <h3 class="text-xl font-bold text-card-foreground">Secure & Compliant</h3>
+                <p class="mt-2 text-muted-foreground">Your data is encrypted and handled with utmost privacy, fully compliant with medical data laws.</p>
+            </div>
+        </div>
+      </section>
+      
+      <section id="faq" class="bg-secondary py-20">
+        <div class="container max-w-3xl mx-auto">
+          <div data-animate>
+            <h2 class="text-3xl font-bold text-center mb-8">Frequently Asked Questions</h2>
+            <div id="faq-accordion" class="space-y-2">
+                <div class="border rounded-md">
+                    <button class="accordion-trigger flex justify-between items-center w-full p-4 font-medium text-left">
+                        <span>Is DermaMind-AI a replacement for a doctor?</span>
+                        <i data-lucide="chevron-down" class="h-5 w-5 transition-transform"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p class="text-muted-foreground p-4 border-t">No. DermaMind-AI is a powerful tool to assist dermatologists in making faster, more accurate diagnoses. It does not replace the expertise of a medical professional.</p>
+                    </div>
+                </div>
+                <div class="border rounded-md">
+                    <button class="accordion-trigger flex justify-between items-center w-full p-4 font-medium text-left">
+                        <span>How accurate is the AI?</span>
+                        <i data-lucide="chevron-down" class="h-5 w-5 transition-transform"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p class="text-muted-foreground p-4 border-t">Our AI models have achieved over 95% accuracy in clinical trials for identifying various skin conditions, including malignant melanomas.</p>
+                    </div>
+                </div>
+                <div class="border rounded-md">
+                    <button class="accordion-trigger flex justify-between items-center w-full p-4 font-medium text-left">
+                        <span>Is my data safe?</span>
+                        <i data-lucide="chevron-down" class="h-5 w-5 transition-transform"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p class="text-muted-foreground p-4 border-t">Yes. All data is encrypted and handled according to strict privacy laws. We prioritize patient confidentiality and data security.</p>
+                    </div>
+                </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t bg-secondary">
+      <div class="container mx-auto px-6 py-6 text-center text-muted-foreground text-sm">
+        <p>&copy; 2025 DermaMind-AI Medical Technologies. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>

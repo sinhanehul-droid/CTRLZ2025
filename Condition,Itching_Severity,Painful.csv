@@ -1,0 +1,8 @@
+Condition,Itching_Severity,Painful,Presence_of_Scale,Scale_Type,Has_Comedones,Location_Face,Location_Extremities,Location_Trunk,Pustules_Present
+Acne Vulgaris,1,1,0,None,1,1,0,1,1
+Psoriasis,2,1,1,Silvery-white,0,0,1,1,0
+Rosacea,1,0,0,None,0,1,0,0,1
+Tinea Versicolor,1,0,1,Fine,0,0,1,1,0
+Scabies,3,0,0,None,0,1,1,1,0
+Atopic Dermatitis,3,0,1,Fine,0,1,1,1,0
+Lichen Planus,3,0,0,None,0,0,1,0,0
